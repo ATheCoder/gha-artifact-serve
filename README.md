@@ -4,7 +4,9 @@ Download a GitHub Actions artifact concurrently, extract it, and optionally serv
 
 ### Requirements
 - **Python**: 3.9+
-- **Token**: `GITHUB_TOKEN` environment variable set to a token with access to the repository. For private repositories this typically needs at least Actions read access (e.g., `actions:read`).
+- **Token**: `GITHUB_TOKEN` environment variable set to a token with access to the repository.  
+  - For private repositories this typically needs at least Actions read access (e.g., `actions:read`).  
+  - See GitHub docs: [Creating a personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) and [About the GITHUB_TOKEN](https://docs.github.com/en/actions/security-guides/automatic-token-authentication).
 
 ### Install
 - **From PyPI (recommended with pipx)**:
@@ -15,7 +17,7 @@ Download a GitHub Actions artifact concurrently, extract it, and optionally serv
   - or for development: `pip install -e .`
 
 ### Quick start
-1) Export your token:
+1) Export your token ([docs](https://docs.github.com/en/actions/security-guides/automatic-token-authentication)):
 
 ```bash
 export GITHUB_TOKEN=ghp_your_token_here
