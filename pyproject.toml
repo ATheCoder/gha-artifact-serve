@@ -1,0 +1,10 @@
+[project]
+name = "gha-artifact-serve"
+version = "0.2.0"
+description = "Download a GitHub Actions artifact concurrently, extract, and serve it"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.31","tqdm>=4.66"]
+
+[project.scripts]
+gha-artifact-serve = "gha_artifact_serve.cli:main"
